@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قائمة المهام</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>تطبيق قائمة المهام</h1>
+  </header>
+
+  <main>
+    <section class="app">
+      <h2>قائمة مهامي</h2>
+      <p class="subtitle">كن منظم ومنتج</p>
+
+      <div class="add-row">
+        <input type="text" id="task-input" placeholder="ما المهمة التي تريد انجازها؟">
+        <button id="add-btn">اضافة</button>
+      </div>
+
+      <div class="filters">
+        <div>
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="active">النشطة</button>
+          <button class="filter-btn" data-filter="done">المكتملة</button>
+        </div>
+        <button id="clear-btn">حذف المكتملة</button>
+      </div>
+
+      <ul id="task-list"></ul>
+      <p id="empty-msg">لا توجد مهام بعد. اضف مهمة من الاعلى!</p>
+
+      <p>المهام المتبقية: <strong id="count">0</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>جامعة الاقصى — كلية الادارة والتمويل — نظم المعلومات الادارية والتجارية المعاصرة</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

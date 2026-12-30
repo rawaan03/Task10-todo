@@ -1,0 +1,164 @@
+body {
+  background-color: #0a1128;
+  color: #e8f1ff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button, input {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+header {
+  background-color: #060b1c;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #00e5ff;
+}
+
+h1, h2 {
+  color: #00e5ff;
+}
+
+main {
+  flex: 1;
+}
+
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #8a9bb8;
+  margin-bottom: 25px;
+}
+
+.add-row {
+  display: flex;
+  gap: 10px;
+}
+
+.add-row input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 10px;
+  border: 2px solid #16213e;
+  background-color: #16213e;
+  color: #e8f1ff;
+}
+
+.add-row input:focus {
+  outline: none;
+  border-color: #00e5ff;
+}
+
+#add-btn {
+  padding: 14px 24px;
+  background-color: #00e5ff;
+  color: #0a1128;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+#add-btn:hover {
+  background-color: #ff80ab;
+  transform: translateY(-2px);
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 2px solid #16213e;
+  background-color: #16213e;
+  color: #e8f1ff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  border-color: #00e5ff;
+}
+
+.filter-btn.active {
+  border-color: #00e5ff;
+  color: #00e5ff;
+  background-color: rgba(0, 229, 255, 0.1);
+}
+
+#clear-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 2px solid #ff80ab;
+  background-color: rgba(255, 128, 171, 0.1);
+  color: #ff80ab;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#clear-btn:hover {
+  background-color: #ff80ab;
+  color: #0a1128;
+}
+
+#task-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  text-align: right;
+}
+
+#task-list li {
+  background-color: #16213e;
+  padding: 14px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #1f2f56;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #6b7c99;
+}
+
+#empty-msg {
+  text-align: center;
+  color: #6b7c99;
+  padding: 35px 0;
+}
+
+#count {
+  color: #00e5ff;
+}
+
+footer {
+  background-color: #060b1c;
+  color: #8a9bb8;
+  padding: 20px;
+  text-align: center;
+  border-top: 2px solid #00e5ff;
+  margin-top: 40px;
+}
